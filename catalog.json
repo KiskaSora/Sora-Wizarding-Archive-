@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "sources": {
     "api": "https://hogwarts-api.com/api",
     "documentation": "https://hogwarts-api.com/getting-started/introduction",
@@ -21,7 +21,26 @@
       "language": "ru",
       "canon": "Канон / справка",
       "source": "https://www.hp-lexicon.org/",
-      "details": "Универсальным средством против всех проклятий не является; постоянные зачарования и сложные защитные контуры могут требовать иных средств."
+      "details": "Универсальным средством против всех проклятий не является; постоянные зачарования и сложные защитные контуры могут требовать иных средств.",
+      "spellClass": "counter",
+      "spellClassLabel": "Контрзаклятия",
+      "spellTags": [
+        "counter",
+        "defense"
+      ],
+      "spellTagLabels": [
+        "Контрзаклятия",
+        "Защитная магия"
+      ],
+      "glyph": "chain",
+      "magicType": "Контрзаклинание",
+      "formula": "Finite Incantatem",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Relashio",
+        "Specialis Revelio"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:specialis-revelio",
@@ -33,7 +52,24 @@
       "language": "ru",
       "canon": "Канон / справка",
       "source": "https://www.hp-lexicon.org/",
-      "details": "Не гарантирует полного раскрытия устройства неизвестного проклятия. Формула также известна по эпизоду с исследованием зелья."
+      "details": "Не гарантирует полного раскрытия устройства неизвестного проклятия. Формула также известна по эпизоду с исследованием зелья.",
+      "spellClass": "diagnostic",
+      "spellClassLabel": "Диагностика и обнаружение",
+      "spellTags": [
+        "diagnostic"
+      ],
+      "spellTagLabels": [
+        "Диагностика и обнаружение"
+      ],
+      "glyph": "eye",
+      "magicType": "Тип не уточнён",
+      "formula": "Specialis Revelio",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Prior Incantato",
+        "Finite Incantatem"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:relashio",
@@ -45,7 +81,26 @@
       "language": "ru",
       "canon": "Канон / справка",
       "source": "https://www.hp-lexicon.org/",
-      "details": "Может заставить цель отпустить удерживаемое; в книгах используется при освобождении дракона от цепей."
+      "details": "Может заставить цель отпустить удерживаемое; в книгах используется при освобождении дракона от цепей.",
+      "spellClass": "counter",
+      "spellClassLabel": "Контрзаклятия",
+      "spellTags": [
+        "counter",
+        "restraint"
+      ],
+      "spellTagLabels": [
+        "Контрзаклятия",
+        "Сдерживание и обездвиживание"
+      ],
+      "glyph": "chain",
+      "magicType": "Контрзаклинание",
+      "formula": "Relashio",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Finite Incantatem",
+        "Diffindo"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:diffindo",
@@ -57,7 +112,22 @@
       "language": "ru",
       "canon": "Канон / справка",
       "source": "https://www.hp-lexicon.org/",
-      "details": "Разрезание физической части предмета не обязательно снимает наложенное проклятие."
+      "details": "Разрезание физической части предмета не обязательно снимает наложенное проклятие.",
+      "spellClass": "household",
+      "spellClassLabel": "Бытовые и ремонтные чары",
+      "spellTags": [
+        "household",
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Бытовые и ремонтные чары",
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Diffindo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:protego",
@@ -69,7 +139,24 @@
       "language": "ru",
       "canon": "Канон / справка",
       "source": "https://www.hp-lexicon.org/",
-      "details": "Не является надёжной защитой от Убивающего проклятия."
+      "details": "Не является надёжной защитой от Убивающего проклятия.",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense"
+      ],
+      "spellTagLabels": [
+        "Защитная магия"
+      ],
+      "glyph": "shield",
+      "magicType": "Чары",
+      "formula": "Protego",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Protego Totalum",
+        "Protego Maxima"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:episkey",
@@ -81,7 +168,24 @@
       "language": "ru",
       "canon": "Канон / справка",
       "source": "https://www.hp-lexicon.org/",
-      "details": "Применяется для небольших травм; тяжёлые проклятые раны требуют другого лечения."
+      "details": "Применяется для небольших травм; тяжёлые проклятые раны требуют другого лечения.",
+      "spellClass": "healing",
+      "spellClassLabel": "Лечебная магия",
+      "spellTags": [
+        "healing"
+      ],
+      "spellTagLabels": [
+        "Лечебная магия"
+      ],
+      "glyph": "heal",
+      "magicType": "Лечебное заклинание",
+      "formula": "Episkey",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Ferula",
+        "Essence of Dittany"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:expecto-patronum",
@@ -93,7 +197,26 @@
       "language": "ru",
       "canon": "Канон / справка",
       "source": "https://www.hp-lexicon.org/",
-      "details": "Требует сильной концентрации и положительного эмоционального источника; телесная форма сложнее бесплотной."
+      "details": "Требует сильной концентрации и положительного эмоционального источника; телесная форма сложнее бесплотной.",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense",
+        "diagnostic"
+      ],
+      "spellTagLabels": [
+        "Защитная магия",
+        "Диагностика и обнаружение"
+      ],
+      "glyph": "shield",
+      "magicType": "Тип не уточнён",
+      "formula": "Expecto Patronum",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Dementor",
+        "Lethifold"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:expelliarmus",
@@ -104,7 +227,20 @@
       "keywords": "дуэль, разоружение",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "attack",
+      "spellClassLabel": "Атакующая магия",
+      "spellTags": [
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Чары",
+      "formula": "Expelliarmus",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:stupefy",
@@ -115,7 +251,23 @@
       "keywords": "ступефай, дуэль",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "attack",
+      "spellClassLabel": "Атакующая магия",
+      "spellTags": [
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Чары",
+      "formula": "Stupefy",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Rennervate"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:lumos",
@@ -126,7 +278,23 @@
       "keywords": "свет",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "elements",
+      "spellClassLabel": "Стихийная магия и свет",
+      "spellTags": [
+        "elements"
+      ],
+      "spellTagLabels": [
+        "Стихийная магия и свет"
+      ],
+      "glyph": "flame",
+      "magicType": "Чары",
+      "formula": "Lumos",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Nox"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:nox",
@@ -137,7 +305,27 @@
       "keywords": "темнота",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "counter",
+      "spellClassLabel": "Контрзаклятия",
+      "spellTags": [
+        "counter",
+        "elements",
+        "stealth"
+      ],
+      "spellTagLabels": [
+        "Контрзаклятия",
+        "Стихийная магия и свет",
+        "Сокрытие и охрана"
+      ],
+      "glyph": "chain",
+      "magicType": "Контрзаклинание",
+      "formula": "Nox",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Lumos"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:accio",
@@ -148,7 +336,20 @@
       "keywords": "призыв",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Чары",
+      "formula": "Accio",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:alohomora",
@@ -159,7 +360,25 @@
       "keywords": "дверь, замок",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "enchant",
+      "spellClassLabel": "Артефакторика и зачарование",
+      "spellTags": [
+        "enchant",
+        "household"
+      ],
+      "spellTagLabels": [
+        "Артефакторика и зачарование",
+        "Бытовые и ремонтные чары"
+      ],
+      "glyph": "gem",
+      "magicType": "Чары",
+      "formula": "Alohomora",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Colloportus"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:homenum-revelio",
@@ -170,7 +389,23 @@
       "keywords": "поиск, человек",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "diagnostic",
+      "spellClassLabel": "Диагностика и обнаружение",
+      "spellTags": [
+        "diagnostic"
+      ],
+      "spellTagLabels": [
+        "Диагностика и обнаружение"
+      ],
+      "glyph": "eye",
+      "magicType": "Тип не уточнён",
+      "formula": "Homenum Revelio",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Specialis Revelio"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:muffliato",
@@ -181,7 +416,20 @@
       "keywords": "тайна, приватность",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "stealth",
+      "spellClassLabel": "Сокрытие и охрана",
+      "spellTags": [
+        "stealth"
+      ],
+      "spellTagLabels": [
+        "Сокрытие и охрана"
+      ],
+      "glyph": "moon",
+      "magicType": "Тип не уточнён",
+      "formula": "Muffliato",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:reparo",
@@ -192,7 +440,22 @@
       "keywords": "ремонт",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "household",
+      "spellClassLabel": "Бытовые и ремонтные чары",
+      "spellTags": [
+        "household",
+        "enchant"
+      ],
+      "spellTagLabels": [
+        "Бытовые и ремонтные чары",
+        "Артефакторика и зачарование"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Reparo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:wingardium-leviosa",
@@ -203,7 +466,20 @@
       "keywords": "левитация",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Чары",
+      "formula": "Wingardium Leviosa",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:petrificus-totalus",
@@ -214,7 +490,20 @@
       "keywords": "дуэль, паралич",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "restraint",
+      "spellClassLabel": "Сдерживание и обездвиживание",
+      "spellTags": [
+        "restraint"
+      ],
+      "spellTagLabels": [
+        "Сдерживание и обездвиживание"
+      ],
+      "glyph": "chain",
+      "magicType": "Тип не уточнён",
+      "formula": "Petrificus Totalus",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:riddikulus",
@@ -225,7 +514,25 @@
       "keywords": "боггарт",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense",
+        "counter"
+      ],
+      "spellTagLabels": [
+        "Защитная магия",
+        "Контрзаклятия"
+      ],
+      "glyph": "shield",
+      "magicType": "Тип не уточнён",
+      "formula": "Riddikulus",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Boggart"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:impervius",
@@ -236,7 +543,22 @@
       "keywords": "вода, дождь",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "household",
+      "spellClassLabel": "Бытовые и ремонтные чары",
+      "spellTags": [
+        "household",
+        "defense"
+      ],
+      "spellTagLabels": [
+        "Бытовые и ремонтные чары",
+        "Защитная магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Чары",
+      "formula": "Impervius",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:obliviate",
@@ -247,7 +569,22 @@
       "keywords": "память",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "mind",
+      "spellClassLabel": "Разум, память и эмоции",
+      "spellTags": [
+        "mind",
+        "dark"
+      ],
+      "spellTagLabels": [
+        "Разум, память и эмоции",
+        "Тёмная магия и проклятия"
+      ],
+      "glyph": "eye",
+      "magicType": "Тип не уточнён",
+      "formula": "Obliviate",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:sectumsempra",
@@ -258,7 +595,24 @@
       "keywords": "проклятие",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "dark",
+      "spellClassLabel": "Тёмная магия и проклятия",
+      "spellTags": [
+        "dark"
+      ],
+      "spellTagLabels": [
+        "Тёмная магия и проклятия"
+      ],
+      "glyph": "moon",
+      "magicType": "Проклятие",
+      "formula": "Sectumsempra",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Vulnera Sanentur"
+      ],
+      "legal": "Тёмная магия; правовой статус зависит от заклинания и обстоятельств.",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:avada-kedavra",
@@ -269,7 +623,21 @@
       "keywords": "тёмная магия",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "unforgivable",
+      "spellClassLabel": "Непростительные проклятия",
+      "spellTags": [
+        "unforgivable"
+      ],
+      "spellTagLabels": [
+        "Непростительные проклятия"
+      ],
+      "glyph": "moon",
+      "magicType": "Проклятие",
+      "formula": "Avada Kedavra",
+      "formulaStatus": "Указана в каталоге",
+      "legal": "Непростительное проклятие; применение к человеку наказуемо в рамках книжного мира.",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:crucio",
@@ -280,7 +648,21 @@
       "keywords": "тёмная магия",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "unforgivable",
+      "spellClassLabel": "Непростительные проклятия",
+      "spellTags": [
+        "unforgivable"
+      ],
+      "spellTagLabels": [
+        "Непростительные проклятия"
+      ],
+      "glyph": "moon",
+      "magicType": "Проклятие",
+      "formula": "Crucio",
+      "formulaStatus": "Указана в каталоге",
+      "legal": "Непростительное проклятие; применение к человеку наказуемо в рамках книжного мира.",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:imperio",
@@ -291,7 +673,21 @@
       "keywords": "тёмная магия",
       "language": "ru",
       "canon": "Канон / справка",
-      "source": "https://www.hp-lexicon.org/"
+      "source": "https://www.hp-lexicon.org/",
+      "spellClass": "unforgivable",
+      "spellClassLabel": "Непростительные проклятия",
+      "spellTags": [
+        "unforgivable"
+      ],
+      "spellTagLabels": [
+        "Непростительные проклятия"
+      ],
+      "glyph": "moon",
+      "magicType": "Проклятие",
+      "formula": "Imperio",
+      "formulaStatus": "Указана в каталоге",
+      "legal": "Непростительное проклятие; применение к человеку наказуемо в рамках книжного мира.",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "creatures:hippogriff",
@@ -812,7 +1208,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "healing",
+      "spellClassLabel": "Лечебная магия",
+      "spellTags": [
+        "healing"
+      ],
+      "spellTagLabels": [
+        "Лечебная магия"
+      ],
+      "glyph": "heal",
+      "magicType": "Лечебное заклинание",
+      "formula": "Anapneo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:rennervate",
@@ -825,7 +1234,23 @@
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
       "verification": "Краткий редакционный пересказ; не постраничная сверка",
-      "details": "Контрмера при оглушении, но не универсальное лечение бессознательного состояния."
+      "details": "Контрмера при оглушении, но не универсальное лечение бессознательного состояния.",
+      "spellClass": "healing",
+      "spellClassLabel": "Лечебная магия",
+      "spellTags": [
+        "healing"
+      ],
+      "spellTagLabels": [
+        "Лечебная магия"
+      ],
+      "glyph": "heal",
+      "magicType": "Лечебное заклинание",
+      "formula": "Rennervate",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Stupefy"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:ferula",
@@ -837,7 +1262,22 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "healing",
+      "spellClassLabel": "Лечебная магия",
+      "spellTags": [
+        "healing",
+        "utility"
+      ],
+      "spellTagLabels": [
+        "Лечебная магия",
+        "Специальные и учебные чары"
+      ],
+      "glyph": "heal",
+      "magicType": "Лечебное заклинание",
+      "formula": "Ferula",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:vulnera-sanentur",
@@ -849,7 +1289,23 @@
       "language": "ru",
       "canon": "Фильм",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "healing",
+      "spellClassLabel": "Лечебная магия",
+      "spellTags": [
+        "healing"
+      ],
+      "spellTagLabels": [
+        "Лечебная магия"
+      ],
+      "glyph": "heal",
+      "magicType": "Лечебное заклинание",
+      "formula": "Vulnera Sanentur",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Sectumsempra"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:scourgify",
@@ -861,7 +1317,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "household",
+      "spellClassLabel": "Бытовые и ремонтные чары",
+      "spellTags": [
+        "household"
+      ],
+      "spellTagLabels": [
+        "Бытовые и ремонтные чары"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Scourgify",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:tergeo",
@@ -873,7 +1342,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "household",
+      "spellClassLabel": "Бытовые и ремонтные чары",
+      "spellTags": [
+        "household"
+      ],
+      "spellTagLabels": [
+        "Бытовые и ремонтные чары"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Tergeo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:aguamenti",
@@ -885,7 +1367,23 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "elements",
+      "spellClassLabel": "Стихийная магия и свет",
+      "spellTags": [
+        "elements"
+      ],
+      "spellTagLabels": [
+        "Стихийная магия и свет"
+      ],
+      "glyph": "flame",
+      "magicType": "Тип не уточнён",
+      "formula": "Aguamenti",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Incendio"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:incendio",
@@ -897,7 +1395,24 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "elements",
+      "spellClassLabel": "Стихийная магия и свет",
+      "spellTags": [
+        "elements"
+      ],
+      "spellTagLabels": [
+        "Стихийная магия и свет"
+      ],
+      "glyph": "flame",
+      "magicType": "Тип не уточнён",
+      "formula": "Incendio",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Aguamenti",
+        "Flame-Freezing Charm"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:lumos-maxima",
@@ -909,7 +1424,20 @@
       "language": "ru",
       "canon": "Фильм",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "elements",
+      "spellClassLabel": "Стихийная магия и свет",
+      "spellTags": [
+        "elements"
+      ],
+      "spellTagLabels": [
+        "Стихийная магия и свет"
+      ],
+      "glyph": "flame",
+      "magicType": "Тип не уточнён",
+      "formula": "Lumos Maxima",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:lumos-solem",
@@ -921,7 +1449,20 @@
       "language": "ru",
       "canon": "Фильм",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "elements",
+      "spellClassLabel": "Стихийная магия и свет",
+      "spellTags": [
+        "elements"
+      ],
+      "spellTagLabels": [
+        "Стихийная магия и свет"
+      ],
+      "glyph": "flame",
+      "magicType": "Тип не уточнён",
+      "formula": "Lumos Solem",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:confringo",
@@ -933,7 +1474,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "attack",
+      "spellClassLabel": "Атакующая магия",
+      "spellTags": [
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Confringo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:reducto",
@@ -945,7 +1499,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "attack",
+      "spellClassLabel": "Атакующая магия",
+      "spellTags": [
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Reducto",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:bombarda",
@@ -957,7 +1524,20 @@
       "language": "ru",
       "canon": "Фильм",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "attack",
+      "spellClassLabel": "Атакующая магия",
+      "spellTags": [
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Bombarda",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:bombarda-maxima",
@@ -969,7 +1549,20 @@
       "language": "ru",
       "canon": "Фильм",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "attack",
+      "spellClassLabel": "Атакующая магия",
+      "spellTags": [
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Bombarda Maxima",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:expulso",
@@ -981,7 +1574,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "attack",
+      "spellClassLabel": "Атакующая магия",
+      "spellTags": [
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Expulso",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:impedimenta",
@@ -993,7 +1599,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "restraint",
+      "spellClassLabel": "Сдерживание и обездвиживание",
+      "spellTags": [
+        "restraint"
+      ],
+      "spellTagLabels": [
+        "Сдерживание и обездвиживание"
+      ],
+      "glyph": "chain",
+      "magicType": "Сглаз (jinx)",
+      "formula": "Impedimenta",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:incarcerous",
@@ -1005,7 +1624,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "restraint",
+      "spellClassLabel": "Сдерживание и обездвиживание",
+      "spellTags": [
+        "restraint"
+      ],
+      "spellTagLabels": [
+        "Сдерживание и обездвиживание"
+      ],
+      "glyph": "chain",
+      "magicType": "Тип не уточнён",
+      "formula": "Incarcerous",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:locomotor-mortis",
@@ -1017,7 +1649,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "restraint",
+      "spellClassLabel": "Сдерживание и обездвиживание",
+      "spellTags": [
+        "restraint"
+      ],
+      "spellTagLabels": [
+        "Сдерживание и обездвиживание"
+      ],
+      "glyph": "chain",
+      "magicType": "Тип не уточнён",
+      "formula": "Locomotor Mortis",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:locomotor",
@@ -1029,7 +1674,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Тип не уточнён",
+      "formula": "Locomotor",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:mobilicorpus",
@@ -1041,7 +1699,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Тип не уточнён",
+      "formula": "Mobilicorpus",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:mobiliarbus",
@@ -1053,7 +1724,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Тип не уточнён",
+      "formula": "Mobiliarbus",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:levicorpus",
@@ -1065,7 +1749,23 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "restraint",
+      "spellClassLabel": "Сдерживание и обездвиживание",
+      "spellTags": [
+        "restraint"
+      ],
+      "spellTagLabels": [
+        "Сдерживание и обездвиживание"
+      ],
+      "glyph": "chain",
+      "magicType": "Тип не уточнён",
+      "formula": "Levicorpus",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Liberacorpus"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:liberacorpus",
@@ -1077,7 +1777,23 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "counter",
+      "spellClassLabel": "Контрзаклятия",
+      "spellTags": [
+        "counter"
+      ],
+      "spellTagLabels": [
+        "Контрзаклятия"
+      ],
+      "glyph": "chain",
+      "magicType": "Контрзаклинание",
+      "formula": "Liberacorpus",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Levicorpus"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:rictusempra",
@@ -1089,7 +1805,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "jinx",
+      "spellClassLabel": "Сглазы и розыгрыши",
+      "spellTags": [
+        "jinx"
+      ],
+      "spellTagLabels": [
+        "Сглазы и розыгрыши"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Rictusempra",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:tarantallegra",
@@ -1101,7 +1830,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "jinx",
+      "spellClassLabel": "Сглазы и розыгрыши",
+      "spellTags": [
+        "jinx"
+      ],
+      "spellTagLabels": [
+        "Сглазы и розыгрыши"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Tarantallegra",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:silencio",
@@ -1113,7 +1855,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "stealth",
+      "spellClassLabel": "Сокрытие и охрана",
+      "spellTags": [
+        "stealth"
+      ],
+      "spellTagLabels": [
+        "Сокрытие и охрана"
+      ],
+      "glyph": "moon",
+      "magicType": "Тип не уточнён",
+      "formula": "Silencio",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:sonorus",
@@ -1125,7 +1880,23 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "utility",
+      "spellClassLabel": "Специальные и учебные чары",
+      "spellTags": [
+        "utility"
+      ],
+      "spellTagLabels": [
+        "Специальные и учебные чары"
+      ],
+      "glyph": "book",
+      "magicType": "Тип не уточнён",
+      "formula": "Sonorus",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Quietus"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:quietus",
@@ -1137,7 +1908,25 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "counter",
+      "spellClassLabel": "Контрзаклятия",
+      "spellTags": [
+        "counter",
+        "utility"
+      ],
+      "spellTagLabels": [
+        "Контрзаклятия",
+        "Специальные и учебные чары"
+      ],
+      "glyph": "chain",
+      "magicType": "Контрзаклинание",
+      "formula": "Quietus",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Sonorus"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:langlock",
@@ -1149,7 +1938,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "jinx",
+      "spellClassLabel": "Сглазы и розыгрыши",
+      "spellTags": [
+        "jinx"
+      ],
+      "spellTagLabels": [
+        "Сглазы и розыгрыши"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Langlock",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:oppugno",
@@ -1161,7 +1963,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "attack",
+      "spellClassLabel": "Атакующая магия",
+      "spellTags": [
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Oppugno",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:avis",
@@ -1173,7 +1988,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "transfiguration",
+      "spellClassLabel": "Трансфигурация и создание",
+      "spellTags": [
+        "transfiguration"
+      ],
+      "spellTagLabels": [
+        "Трансфигурация и создание"
+      ],
+      "glyph": "star",
+      "magicType": "Трансфигурация",
+      "formula": "Avis",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:serpensortia",
@@ -1185,7 +2013,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "transfiguration",
+      "spellClassLabel": "Трансфигурация и создание",
+      "spellTags": [
+        "transfiguration"
+      ],
+      "spellTagLabels": [
+        "Трансфигурация и создание"
+      ],
+      "glyph": "star",
+      "magicType": "Трансфигурация",
+      "formula": "Serpensortia",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:vipera-evanesca",
@@ -1197,7 +2038,20 @@
       "language": "ru",
       "canon": "Фильм",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "counter",
+      "spellClassLabel": "Контрзаклятия",
+      "spellTags": [
+        "counter"
+      ],
+      "spellTagLabels": [
+        "Контрзаклятия"
+      ],
+      "glyph": "chain",
+      "magicType": "Контрзаклинание",
+      "formula": "Vipera Evanesca",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:evanesco",
@@ -1209,7 +2063,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "transfiguration",
+      "spellClassLabel": "Трансфигурация и создание",
+      "spellTags": [
+        "transfiguration"
+      ],
+      "spellTagLabels": [
+        "Трансфигурация и создание"
+      ],
+      "glyph": "star",
+      "magicType": "Трансфигурация",
+      "formula": "Evanesco",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:engorgio",
@@ -1221,7 +2088,25 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "transfiguration",
+      "spellClassLabel": "Трансфигурация и создание",
+      "spellTags": [
+        "transfiguration",
+        "household"
+      ],
+      "spellTagLabels": [
+        "Трансфигурация и создание",
+        "Бытовые и ремонтные чары"
+      ],
+      "glyph": "star",
+      "magicType": "Тип не уточнён",
+      "formula": "Engorgio",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Reducio"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:reducio",
@@ -1233,7 +2118,25 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "counter",
+      "spellClassLabel": "Контрзаклятия",
+      "spellTags": [
+        "counter",
+        "transfiguration"
+      ],
+      "spellTagLabels": [
+        "Контрзаклятия",
+        "Трансфигурация и создание"
+      ],
+      "glyph": "chain",
+      "magicType": "Контрзаклинание",
+      "formula": "Reducio",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Engorgio"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:duro",
@@ -1245,7 +2148,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "transfiguration",
+      "spellClassLabel": "Трансфигурация и создание",
+      "spellTags": [
+        "transfiguration"
+      ],
+      "spellTagLabels": [
+        "Трансфигурация и создание"
+      ],
+      "glyph": "star",
+      "magicType": "Трансфигурация",
+      "formula": "Duro",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:glisseo",
@@ -1257,7 +2173,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "transfiguration",
+      "spellClassLabel": "Трансфигурация и создание",
+      "spellTags": [
+        "transfiguration"
+      ],
+      "spellTagLabels": [
+        "Трансфигурация и создание"
+      ],
+      "glyph": "star",
+      "magicType": "Трансфигурация",
+      "formula": "Glisseo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:geminio",
@@ -1269,7 +2198,22 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "transfiguration",
+      "spellClassLabel": "Трансфигурация и создание",
+      "spellTags": [
+        "transfiguration",
+        "enchant"
+      ],
+      "spellTagLabels": [
+        "Трансфигурация и создание",
+        "Артефакторика и зачарование"
+      ],
+      "glyph": "star",
+      "magicType": "Трансфигурация",
+      "formula": "Geminio",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:flagrate",
@@ -1281,7 +2225,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "utility",
+      "spellClassLabel": "Специальные и учебные чары",
+      "spellTags": [
+        "utility"
+      ],
+      "spellTagLabels": [
+        "Специальные и учебные чары"
+      ],
+      "glyph": "book",
+      "magicType": "Тип не уточнён",
+      "formula": "Flagrate",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:point-me",
@@ -1293,7 +2250,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "diagnostic",
+      "spellClassLabel": "Диагностика и обнаружение",
+      "spellTags": [
+        "diagnostic"
+      ],
+      "spellTagLabels": [
+        "Диагностика и обнаружение"
+      ],
+      "glyph": "eye",
+      "magicType": "Тип не уточнён",
+      "formula": "Point Me",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:prior-incantato",
@@ -1305,7 +2275,23 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "diagnostic",
+      "spellClassLabel": "Диагностика и обнаружение",
+      "spellTags": [
+        "diagnostic"
+      ],
+      "spellTagLabels": [
+        "Диагностика и обнаружение"
+      ],
+      "glyph": "eye",
+      "magicType": "Тип не уточнён",
+      "formula": "Prior Incantato",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Deletrius"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:deletrius",
@@ -1317,7 +2303,23 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "counter",
+      "spellClassLabel": "Контрзаклятия",
+      "spellTags": [
+        "counter"
+      ],
+      "spellTagLabels": [
+        "Контрзаклятия"
+      ],
+      "glyph": "chain",
+      "magicType": "Контрзаклинание",
+      "formula": "Deletrius",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Prior Incantato"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:aparecium",
@@ -1329,7 +2331,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "diagnostic",
+      "spellClassLabel": "Диагностика и обнаружение",
+      "spellTags": [
+        "diagnostic"
+      ],
+      "spellTagLabels": [
+        "Диагностика и обнаружение"
+      ],
+      "glyph": "eye",
+      "magicType": "Тип не уточнён",
+      "formula": "Aparecium",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:cave-inimicum",
@@ -1341,7 +2356,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense"
+      ],
+      "spellTagLabels": [
+        "Защитная магия"
+      ],
+      "glyph": "shield",
+      "magicType": "Тип не уточнён",
+      "formula": "Cave Inimicum",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:salvio-hexia",
@@ -1354,7 +2382,20 @@
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
       "verification": "Краткий редакционный пересказ; не постраничная сверка",
-      "details": "Не следует автоматически считать универсальным отражателем любых заклятий."
+      "details": "Не следует автоматически считать универсальным отражателем любых заклятий.",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense"
+      ],
+      "spellTagLabels": [
+        "Защитная магия"
+      ],
+      "glyph": "shield",
+      "magicType": "Тип не уточнён",
+      "formula": "Salvio Hexia",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:protego-totalum",
@@ -1366,7 +2407,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense"
+      ],
+      "spellTagLabels": [
+        "Защитная магия"
+      ],
+      "glyph": "shield",
+      "magicType": "Тип не уточнён",
+      "formula": "Protego Totalum",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:repello-muggletum",
@@ -1378,7 +2432,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "stealth",
+      "spellClassLabel": "Сокрытие и охрана",
+      "spellTags": [
+        "stealth"
+      ],
+      "spellTagLabels": [
+        "Сокрытие и охрана"
+      ],
+      "glyph": "moon",
+      "magicType": "Тип не уточнён",
+      "formula": "Repello Muggletum",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:colloportus",
@@ -1390,7 +2457,25 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "enchant",
+      "spellClassLabel": "Артефакторика и зачарование",
+      "spellTags": [
+        "enchant",
+        "stealth"
+      ],
+      "spellTagLabels": [
+        "Артефакторика и зачарование",
+        "Сокрытие и охрана"
+      ],
+      "glyph": "gem",
+      "magicType": "Тип не уточнён",
+      "formula": "Colloportus",
+      "formulaStatus": "Указана в каталоге",
+      "related": [
+        "Alohomora"
+      ],
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:portus",
@@ -1402,7 +2487,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Тип не уточнён",
+      "formula": "Portus",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:obscuro",
@@ -1414,7 +2512,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "restraint",
+      "spellClassLabel": "Сдерживание и обездвиживание",
+      "spellTags": [
+        "restraint"
+      ],
+      "spellTagLabels": [
+        "Сдерживание и обездвиживание"
+      ],
+      "glyph": "chain",
+      "magicType": "Тип не уточнён",
+      "formula": "Obscuro",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:confundo",
@@ -1426,7 +2537,22 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "mind",
+      "spellClassLabel": "Разум, память и эмоции",
+      "spellTags": [
+        "mind",
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Разум, память и эмоции",
+        "Атакующая магия"
+      ],
+      "glyph": "eye",
+      "magicType": "Тип не уточнён",
+      "formula": "Confundo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:legilimens",
@@ -1438,7 +2564,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "mind",
+      "spellClassLabel": "Разум, память и эмоции",
+      "spellTags": [
+        "mind"
+      ],
+      "spellTagLabels": [
+        "Разум, память и эмоции"
+      ],
+      "glyph": "eye",
+      "magicType": "Тип не уточнён",
+      "formula": "Legilimens",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:morsmordre",
@@ -1450,7 +2589,21 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "dark",
+      "spellClassLabel": "Тёмная магия и проклятия",
+      "spellTags": [
+        "dark"
+      ],
+      "spellTagLabels": [
+        "Тёмная магия и проклятия"
+      ],
+      "glyph": "moon",
+      "magicType": "Тип не уточнён",
+      "formula": "Morsmordre",
+      "formulaStatus": "Указана в каталоге",
+      "legal": "Тёмная магия; правовой статус зависит от заклинания и обстоятельств.",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:piertotum-locomotor",
@@ -1462,7 +2615,22 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "transfiguration",
+      "spellClassLabel": "Трансфигурация и создание",
+      "spellTags": [
+        "transfiguration",
+        "defense"
+      ],
+      "spellTagLabels": [
+        "Трансфигурация и создание",
+        "Защитная магия"
+      ],
+      "glyph": "star",
+      "magicType": "Тип не уточнён",
+      "formula": "Piertotum Locomotor",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:harmonia-nectere-passus",
@@ -1474,7 +2642,20 @@
       "language": "ru",
       "canon": "Фильм",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "enchant",
+      "spellClassLabel": "Артефакторика и зачарование",
+      "spellTags": [
+        "enchant"
+      ],
+      "spellTagLabels": [
+        "Артефакторика и зачарование"
+      ],
+      "glyph": "gem",
+      "magicType": "Тип не уточнён",
+      "formula": "Harmonia Nectere Passus",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:arresto-momentum",
@@ -1486,7 +2667,22 @@
       "language": "ru",
       "canon": "Фильм",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense",
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Защитная магия",
+        "Перемещение и левитация"
+      ],
+      "glyph": "shield",
+      "magicType": "Тип не уточнён",
+      "formula": "Arresto Momentum",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:ascendio",
@@ -1498,7 +2694,20 @@
       "language": "ru",
       "canon": "Фильм",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Тип не уточнён",
+      "formula": "Ascendio",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:disillusionment-charm",
@@ -1510,7 +2719,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "stealth",
+      "spellClassLabel": "Сокрытие и охрана",
+      "spellTags": [
+        "stealth"
+      ],
+      "spellTagLabels": [
+        "Сокрытие и охрана"
+      ],
+      "glyph": "moon",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:bubble-head-charm",
@@ -1522,7 +2744,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "utility",
+      "spellClassLabel": "Специальные и учебные чары",
+      "spellTags": [
+        "utility"
+      ],
+      "spellTagLabels": [
+        "Специальные и учебные чары"
+      ],
+      "glyph": "book",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:fidelius-charm",
@@ -1534,7 +2769,22 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "stealth",
+      "spellClassLabel": "Сокрытие и охрана",
+      "spellTags": [
+        "stealth",
+        "enchant"
+      ],
+      "spellTagLabels": [
+        "Сокрытие и охрана",
+        "Артефакторика и зачарование"
+      ],
+      "glyph": "moon",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:unbreakable-vow",
@@ -1546,7 +2796,22 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "enchant",
+      "spellClassLabel": "Артефакторика и зачарование",
+      "spellTags": [
+        "enchant",
+        "dark"
+      ],
+      "spellTagLabels": [
+        "Артефакторика и зачарование",
+        "Тёмная магия и проклятия"
+      ],
+      "glyph": "gem",
+      "magicType": "Тип не уточнён",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:undetectable-extension-charm",
@@ -1558,7 +2823,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "enchant",
+      "spellClassLabel": "Артефакторика и зачарование",
+      "spellTags": [
+        "enchant"
+      ],
+      "spellTagLabels": [
+        "Артефакторика и зачарование"
+      ],
+      "glyph": "gem",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:caterwauling-charm",
@@ -1570,7 +2848,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "stealth",
+      "spellClassLabel": "Сокрытие и охрана",
+      "spellTags": [
+        "stealth"
+      ],
+      "spellTagLabels": [
+        "Сокрытие и охрана"
+      ],
+      "glyph": "moon",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:anti-apparition-jinx",
@@ -1582,7 +2873,22 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "stealth",
+      "spellClassLabel": "Сокрытие и охрана",
+      "spellTags": [
+        "stealth",
+        "enchant"
+      ],
+      "spellTagLabels": [
+        "Сокрытие и охрана",
+        "Артефакторика и зачарование"
+      ],
+      "glyph": "moon",
+      "magicType": "Тип не уточнён",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:freezing-charm",
@@ -1594,7 +2900,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "restraint",
+      "spellClassLabel": "Сдерживание и обездвиживание",
+      "spellTags": [
+        "restraint"
+      ],
+      "spellTagLabels": [
+        "Сдерживание и обездвиживание"
+      ],
+      "glyph": "chain",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:hurling-hex",
@@ -1606,7 +2925,21 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "dark",
+      "spellClassLabel": "Тёмная магия и проклятия",
+      "spellTags": [
+        "dark"
+      ],
+      "spellTagLabels": [
+        "Тёмная магия и проклятия"
+      ],
+      "glyph": "moon",
+      "magicType": "Сглаз (hex)",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "legal": "Тёмная магия; правовой статус зависит от заклинания и обстоятельств.",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:jelly-legs-jinx",
@@ -1618,7 +2951,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "jinx",
+      "spellClassLabel": "Сглазы и розыгрыши",
+      "spellTags": [
+        "jinx"
+      ],
+      "spellTagLabels": [
+        "Сглазы и розыгрыши"
+      ],
+      "glyph": "wand",
+      "magicType": "Сглаз (jinx)",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:bat-bogey-hex",
@@ -1630,7 +2976,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "jinx",
+      "spellClassLabel": "Сглазы и розыгрыши",
+      "spellTags": [
+        "jinx"
+      ],
+      "spellTagLabels": [
+        "Сглазы и розыгрыши"
+      ],
+      "glyph": "wand",
+      "magicType": "Сглаз (hex)",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:imperturbable-charm",
@@ -1642,7 +3001,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense"
+      ],
+      "spellTagLabels": [
+        "Защитная магия"
+      ],
+      "glyph": "shield",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:permanent-sticking-charm",
@@ -1654,7 +3026,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/",
-      "verification": "Краткий редакционный пересказ; не постраничная сверка"
+      "verification": "Краткий редакционный пересказ; не постраничная сверка",
+      "spellClass": "enchant",
+      "spellClassLabel": "Артефакторика и зачарование",
+      "spellTags": [
+        "enchant"
+      ],
+      "spellTagLabels": [
+        "Артефакторика и зачарование"
+      ],
+      "glyph": "gem",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "creatures:hinkypunk",
@@ -3508,7 +4893,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "jinx",
+      "spellClassLabel": "Сглазы и розыгрыши",
+      "spellTags": [
+        "jinx"
+      ],
+      "spellTagLabels": [
+        "Сглазы и розыгрыши"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Densaugeo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:deprimo",
@@ -3520,7 +4918,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "attack",
+      "spellClassLabel": "Атакующая магия",
+      "spellTags": [
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Deprimo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:dissendium",
@@ -3532,7 +4943,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "enchant",
+      "spellClassLabel": "Артефакторика и зачарование",
+      "spellTags": [
+        "enchant"
+      ],
+      "spellTagLabels": [
+        "Артефакторика и зачарование"
+      ],
+      "glyph": "gem",
+      "magicType": "Тип не уточнён",
+      "formula": "Dissendium",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:erecto",
@@ -3544,7 +4968,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "household",
+      "spellClassLabel": "Бытовые и ремонтные чары",
+      "spellTags": [
+        "household"
+      ],
+      "spellTagLabels": [
+        "Бытовые и ремонтные чары"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Erecto",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:meteolojinx-recanto",
@@ -3556,7 +4993,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "counter",
+      "spellClassLabel": "Контрзаклятия",
+      "spellTags": [
+        "counter"
+      ],
+      "spellTagLabels": [
+        "Контрзаклятия"
+      ],
+      "glyph": "chain",
+      "magicType": "Контрзаклинание",
+      "formula": "Meteolojinx Recanto",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:orchideous",
@@ -3568,7 +5018,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "transfiguration",
+      "spellClassLabel": "Трансфигурация и создание",
+      "spellTags": [
+        "transfiguration"
+      ],
+      "spellTagLabels": [
+        "Трансфигурация и создание"
+      ],
+      "glyph": "star",
+      "magicType": "Трансфигурация",
+      "formula": "Orchideous",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:peskipiksi-pesternomi",
@@ -3581,7 +5044,20 @@
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
       "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
-      "details": "Не считать надёжным заклинанием: в показанной сцене оно не сработало."
+      "details": "Не считать надёжным заклинанием: в показанной сцене оно не сработало.",
+      "spellClass": "utility",
+      "spellClassLabel": "Специальные и учебные чары",
+      "spellTags": [
+        "utility"
+      ],
+      "spellTagLabels": [
+        "Специальные и учебные чары"
+      ],
+      "glyph": "book",
+      "magicType": "Тип не уточнён",
+      "formula": "Peskipiksi Pesternomi",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:inanimatus-conjurus",
@@ -3593,7 +5069,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "utility",
+      "spellClassLabel": "Специальные и учебные чары",
+      "spellTags": [
+        "utility"
+      ],
+      "spellTagLabels": [
+        "Специальные и учебные чары"
+      ],
+      "glyph": "book",
+      "magicType": "Тип не уточнён",
+      "formula": "Inanimatus Conjurus",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:waddiwasi",
@@ -3605,7 +5094,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Тип не уточнён",
+      "formula": "Waddiwasi",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:furnunculus",
@@ -3617,7 +5119,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "jinx",
+      "spellClassLabel": "Сглазы и розыгрыши",
+      "spellTags": [
+        "jinx"
+      ],
+      "spellTagLabels": [
+        "Сглазы и розыгрыши"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Furnunculus",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:slug-vomiting-charm",
@@ -3630,7 +5145,20 @@
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
       "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
-      "details": "В книге конкретная формула не дана."
+      "details": "В книге конкретная формула не дана.",
+      "spellClass": "jinx",
+      "spellClassLabel": "Сглазы и розыгрыши",
+      "spellTags": [
+        "jinx"
+      ],
+      "spellTagLabels": [
+        "Сглазы и розыгрыши"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:trip-jinx",
@@ -3642,7 +5170,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "jinx",
+      "spellClassLabel": "Сглазы и розыгрыши",
+      "spellTags": [
+        "jinx"
+      ],
+      "spellTagLabels": [
+        "Сглазы и розыгрыши"
+      ],
+      "glyph": "wand",
+      "magicType": "Сглаз (jinx)",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:stinging-hex",
@@ -3654,7 +5195,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "jinx",
+      "spellClassLabel": "Сглазы и розыгрыши",
+      "spellTags": [
+        "jinx"
+      ],
+      "spellTagLabels": [
+        "Сглазы и розыгрыши"
+      ],
+      "glyph": "wand",
+      "magicType": "Сглаз (hex)",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:conjunctivitis-curse",
@@ -3666,7 +5220,21 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "dark",
+      "spellClassLabel": "Тёмная магия и проклятия",
+      "spellTags": [
+        "dark"
+      ],
+      "spellTagLabels": [
+        "Тёмная магия и проклятия"
+      ],
+      "glyph": "moon",
+      "magicType": "Проклятие",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "legal": "Тёмная магия; правовой статус зависит от заклинания и обстоятельств.",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:entrail-expelling-curse",
@@ -3678,7 +5246,21 @@
       "language": "ru",
       "canon": "Расширенная вселенная",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "dark",
+      "spellClassLabel": "Тёмная магия и проклятия",
+      "spellTags": [
+        "dark"
+      ],
+      "spellTagLabels": [
+        "Тёмная магия и проклятия"
+      ],
+      "glyph": "moon",
+      "magicType": "Проклятие",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "legal": "Тёмная магия; правовой статус зависит от заклинания и обстоятельств.",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:flame-freezing-charm",
@@ -3690,7 +5272,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense"
+      ],
+      "spellTagLabels": [
+        "Защитная магия"
+      ],
+      "glyph": "shield",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:cushioning-charm",
@@ -3702,7 +5297,22 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense",
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Защитная магия",
+        "Перемещение и левитация"
+      ],
+      "glyph": "shield",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:braking-charm",
@@ -3714,7 +5324,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:hover-charm",
@@ -3726,7 +5349,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:cheering-charm",
@@ -3739,7 +5375,20 @@
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
       "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
-      "details": "Чрезмерное действие может приводить к неконтролируемому смеху."
+      "details": "Чрезмерное действие может приводить к неконтролируемому смеху.",
+      "spellClass": "mind",
+      "spellClassLabel": "Разум, память и эмоции",
+      "spellTags": [
+        "mind"
+      ],
+      "spellTagLabels": [
+        "Разум, память и эмоции"
+      ],
+      "glyph": "eye",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:colour-change-charm",
@@ -3751,7 +5400,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "household",
+      "spellClassLabel": "Бытовые и ремонтные чары",
+      "spellTags": [
+        "household"
+      ],
+      "spellTagLabels": [
+        "Бытовые и ремонтные чары"
+      ],
+      "glyph": "wand",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:hair-thickening-charm",
@@ -3763,7 +5425,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "household",
+      "spellClassLabel": "Бытовые и ремонтные чары",
+      "spellTags": [
+        "household"
+      ],
+      "spellTagLabels": [
+        "Бытовые и ремонтные чары"
+      ],
+      "glyph": "wand",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:hot-air-charm",
@@ -3775,7 +5450,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "household",
+      "spellClassLabel": "Бытовые и ремонтные чары",
+      "spellTags": [
+        "household"
+      ],
+      "spellTagLabels": [
+        "Бытовые и ремонтные чары"
+      ],
+      "glyph": "wand",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:warming-charm",
@@ -3787,7 +5475,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "household",
+      "spellClassLabel": "Бытовые и ремонтные чары",
+      "spellTags": [
+        "household"
+      ],
+      "spellTagLabels": [
+        "Бытовые и ремонтные чары"
+      ],
+      "glyph": "wand",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:immobulus",
@@ -3799,7 +5500,20 @@
       "language": "ru",
       "canon": "Фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "restraint",
+      "spellClassLabel": "Сдерживание и обездвиживание",
+      "spellTags": [
+        "restraint"
+      ],
+      "spellTagLabels": [
+        "Сдерживание и обездвиживание"
+      ],
+      "glyph": "chain",
+      "magicType": "Тип не уточнён",
+      "formula": "Immobulus",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:oculus-reparo",
@@ -3811,7 +5525,20 @@
       "language": "ru",
       "canon": "Фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "household",
+      "spellClassLabel": "Бытовые и ремонтные чары",
+      "spellTags": [
+        "household"
+      ],
+      "spellTagLabels": [
+        "Бытовые и ремонтные чары"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Oculus Reparo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:brackium-emendo",
@@ -3824,7 +5551,20 @@
       "canon": "Фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
       "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
-      "details": "В сцене её применение заканчивается исчезновением костей."
+      "details": "В сцене её применение заканчивается исчезновением костей.",
+      "spellClass": "healing",
+      "spellClassLabel": "Лечебная магия",
+      "spellTags": [
+        "healing"
+      ],
+      "spellTagLabels": [
+        "Лечебная магия"
+      ],
+      "glyph": "heal",
+      "magicType": "Лечебное заклинание",
+      "formula": "Brackium Emendo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:cistem-aperio",
@@ -3836,7 +5576,20 @@
       "language": "ru",
       "canon": "Фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "enchant",
+      "spellClassLabel": "Артефакторика и зачарование",
+      "spellTags": [
+        "enchant"
+      ],
+      "spellTagLabels": [
+        "Артефакторика и зачарование"
+      ],
+      "glyph": "gem",
+      "magicType": "Тип не уточнён",
+      "formula": "Cistem Aperio",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:alarte-ascendare",
@@ -3848,7 +5601,20 @@
       "language": "ru",
       "canon": "Фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Тип не уточнён",
+      "formula": "Alarte Ascendare",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:arania-exumai",
@@ -3860,7 +5626,20 @@
       "language": "ru",
       "canon": "Фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "attack",
+      "spellClassLabel": "Атакующая магия",
+      "spellTags": [
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Arania Exumai",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:protego-maxima",
@@ -3872,7 +5651,20 @@
       "language": "ru",
       "canon": "Фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense"
+      ],
+      "spellTagLabels": [
+        "Защитная магия"
+      ],
+      "glyph": "shield",
+      "magicType": "Тип не уточнён",
+      "formula": "Protego Maxima",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:fianto-duri",
@@ -3885,7 +5677,20 @@
       "canon": "Фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
       "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
-      "details": "Самостоятельный точный эффект не установлен."
+      "details": "Самостоятельный точный эффект не установлен.",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense"
+      ],
+      "spellTagLabels": [
+        "Защитная магия"
+      ],
+      "glyph": "shield",
+      "magicType": "Тип не уточнён",
+      "formula": "Fianto Duri",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:repello-inimicum",
@@ -3897,7 +5702,20 @@
       "language": "ru",
       "canon": "Фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense"
+      ],
+      "spellTagLabels": [
+        "Защитная магия"
+      ],
+      "glyph": "shield",
+      "magicType": "Тип не уточнён",
+      "formula": "Repello Inimicum",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:protego-diabolica",
@@ -3909,7 +5727,23 @@
       "language": "ru",
       "canon": "Фантастические твари / фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "dark",
+      "spellClassLabel": "Тёмная магия и проклятия",
+      "spellTags": [
+        "dark",
+        "elements"
+      ],
+      "spellTagLabels": [
+        "Тёмная магия и проклятия",
+        "Стихийная магия и свет"
+      ],
+      "glyph": "moon",
+      "magicType": "Тип не уточнён",
+      "formula": "Protego Diabolica",
+      "formulaStatus": "Указана в каталоге",
+      "legal": "Тёмная магия; правовой статус зависит от заклинания и обстоятельств.",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:nebulus",
@@ -3921,7 +5755,22 @@
       "language": "ru",
       "canon": "Фантастические твари / фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "elements",
+      "spellClassLabel": "Стихийная магия и свет",
+      "spellTags": [
+        "elements",
+        "stealth"
+      ],
+      "spellTagLabels": [
+        "Стихийная магия и свет",
+        "Сокрытие и охрана"
+      ],
+      "glyph": "flame",
+      "magicType": "Тип не уточнён",
+      "formula": "Nebulus",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:ventus",
@@ -3933,7 +5782,20 @@
       "language": "ru",
       "canon": "Фантастические твари / фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "elements",
+      "spellClassLabel": "Стихийная магия и свет",
+      "spellTags": [
+        "elements"
+      ],
+      "spellTagLabels": [
+        "Стихийная магия и свет"
+      ],
+      "glyph": "flame",
+      "magicType": "Тип не уточнён",
+      "formula": "Ventus",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:finestra",
@@ -3945,7 +5807,20 @@
       "language": "ru",
       "canon": "Фантастические твари / фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "attack",
+      "spellClassLabel": "Атакующая магия",
+      "spellTags": [
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Finestra",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:papyrus-reparo",
@@ -3957,7 +5832,20 @@
       "language": "ru",
       "canon": "Фантастические твари / фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "household",
+      "spellClassLabel": "Бытовые и ремонтные чары",
+      "spellTags": [
+        "household"
+      ],
+      "spellTagLabels": [
+        "Бытовые и ремонтные чары"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Papyrus Reparo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:circumrota",
@@ -3969,7 +5857,20 @@
       "language": "ru",
       "canon": "Фантастические твари / фильмы",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Тип не уточнён",
+      "formula": "Circumrota",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:flipendo",
@@ -3981,7 +5882,20 @@
       "language": "ru",
       "canon": "Игры",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "attack",
+      "spellClassLabel": "Атакующая магия",
+      "spellTags": [
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Flipendo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:depulso",
@@ -3993,7 +5907,20 @@
       "language": "ru",
       "canon": "Игры",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "attack",
+      "spellClassLabel": "Атакующая магия",
+      "spellTags": [
+        "attack"
+      ],
+      "spellTagLabels": [
+        "Атакующая магия"
+      ],
+      "glyph": "wand",
+      "magicType": "Тип не уточнён",
+      "formula": "Depulso",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:levioso",
@@ -4005,7 +5932,20 @@
       "language": "ru",
       "canon": "Игры / Hogwarts Legacy",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Тип не уточнён",
+      "formula": "Levioso",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:descendo",
@@ -4017,7 +5957,20 @@
       "language": "ru",
       "canon": "Книги / игры",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "movement",
+      "spellClassLabel": "Перемещение и левитация",
+      "spellTags": [
+        "movement"
+      ],
+      "spellTagLabels": [
+        "Перемещение и левитация"
+      ],
+      "glyph": "wing",
+      "magicType": "Тип не уточнён",
+      "formula": "Descendo",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:glacius",
@@ -4029,7 +5982,20 @@
       "language": "ru",
       "canon": "Игры",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "restraint",
+      "spellClassLabel": "Сдерживание и обездвиживание",
+      "spellTags": [
+        "restraint"
+      ],
+      "spellTagLabels": [
+        "Сдерживание и обездвиживание"
+      ],
+      "glyph": "chain",
+      "magicType": "Тип не уточнён",
+      "formula": "Glacius",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:transformation-spell",
@@ -4041,7 +6007,20 @@
       "language": "ru",
       "canon": "Игры / Hogwarts Legacy",
       "source": "https://www.hp-lexicon.org/magic/spells-films-games/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "transfiguration",
+      "spellClassLabel": "Трансфигурация и создание",
+      "spellTags": [
+        "transfiguration"
+      ],
+      "spellTagLabels": [
+        "Трансфигурация и создание"
+      ],
+      "glyph": "star",
+      "magicType": "Трансфигурация",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:concealment-charms",
@@ -4053,7 +6032,20 @@
       "language": "ru",
       "canon": "Книжный мир / справка",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "stealth",
+      "spellClassLabel": "Сокрытие и охрана",
+      "spellTags": [
+        "stealth"
+      ],
+      "spellTagLabels": [
+        "Сокрытие и охрана"
+      ],
+      "glyph": "moon",
+      "magicType": "Чары",
+      "formula": "Concealment Charms",
+      "formulaStatus": "Указана в каталоге",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:unplottability",
@@ -4065,7 +6057,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "stealth",
+      "spellClassLabel": "Сокрытие и охрана",
+      "spellTags": [
+        "stealth"
+      ],
+      "spellTagLabels": [
+        "Сокрытие и охрана"
+      ],
+      "glyph": "moon",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:age-line",
@@ -4077,7 +6082,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "stealth",
+      "spellClassLabel": "Сокрытие и охрана",
+      "spellTags": [
+        "stealth"
+      ],
+      "spellTagLabels": [
+        "Сокрытие и охрана"
+      ],
+      "glyph": "moon",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:anti-cheating-spell",
@@ -4089,7 +6107,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "enchant",
+      "spellClassLabel": "Артефакторика и зачарование",
+      "spellTags": [
+        "enchant"
+      ],
+      "spellTagLabels": [
+        "Артефакторика и зачарование"
+      ],
+      "glyph": "gem",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:taboo",
@@ -4101,7 +6132,21 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "dark",
+      "spellClassLabel": "Тёмная магия и проклятия",
+      "spellTags": [
+        "dark"
+      ],
+      "spellTagLabels": [
+        "Тёмная магия и проклятия"
+      ],
+      "glyph": "moon",
+      "magicType": "Тип не уточнён",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "legal": "Тёмная магия; правовой статус зависит от заклинания и обстоятельств.",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:protean-charm",
@@ -4113,7 +6158,20 @@
       "language": "ru",
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "enchant",
+      "spellClassLabel": "Артефакторика и зачарование",
+      "spellTags": [
+        "enchant"
+      ],
+      "spellTagLabels": [
+        "Артефакторика и зачарование"
+      ],
+      "glyph": "gem",
+      "magicType": "Чары",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:fiendfyre",
@@ -4126,7 +6184,23 @@
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
       "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
-      "details": "Опасен в том числе для самого заклинателя; надёжная формула прекращения в книгах не раскрыта."
+      "details": "Опасен в том числе для самого заклинателя; надёжная формула прекращения в книгах не раскрыта.",
+      "spellClass": "dark",
+      "spellClassLabel": "Тёмная магия и проклятия",
+      "spellTags": [
+        "dark",
+        "elements"
+      ],
+      "spellTagLabels": [
+        "Тёмная магия и проклятия",
+        "Стихийная магия и свет"
+      ],
+      "glyph": "moon",
+      "magicType": "Проклятие",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "legal": "Тёмная магия; правовой статус зависит от заклинания и обстоятельств.",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:sacrificial-protection",
@@ -4139,7 +6213,20 @@
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
       "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
-      "details": "Не обычное заклинание с доступной формулой."
+      "details": "Не обычное заклинание с доступной формулой.",
+      "spellClass": "defense",
+      "spellClassLabel": "Защитная магия",
+      "spellTags": [
+        "defense"
+      ],
+      "spellTagLabels": [
+        "Защитная магия"
+      ],
+      "glyph": "shield",
+      "magicType": "Магическое явление / техника",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:priori-incantatem",
@@ -4152,7 +6239,22 @@
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
       "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
-      "details": "Не путать с диагностической формулой Prior Incantato."
+      "details": "Не путать с диагностической формулой Prior Incantato.",
+      "spellClass": "diagnostic",
+      "spellClassLabel": "Диагностика и обнаружение",
+      "spellTags": [
+        "diagnostic",
+        "utility"
+      ],
+      "spellTagLabels": [
+        "Диагностика и обнаружение",
+        "Специальные и учебные чары"
+      ],
+      "glyph": "eye",
+      "magicType": "Магическое явление / техника",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:nonverbal-magic",
@@ -4165,7 +6267,20 @@
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
       "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
-      "details": "Требует концентрации и практики."
+      "details": "Требует концентрации и практики.",
+      "spellClass": "utility",
+      "spellClassLabel": "Специальные и учебные чары",
+      "spellTags": [
+        "utility"
+      ],
+      "spellTagLabels": [
+        "Специальные и учебные чары"
+      ],
+      "glyph": "book",
+      "magicType": "Магическое явление / техника",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "spells:wandless-magic",
@@ -4177,7 +6292,20 @@
       "language": "ru",
       "canon": "Книги / расширенная вселенная",
       "source": "https://www.hp-lexicon.org/magiccategory/spells/",
-      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали."
+      "verification": "Редакционная справка; источник для дальнейшей сверки, не подтверждение каждой детали.",
+      "spellClass": "utility",
+      "spellClassLabel": "Специальные и учебные чары",
+      "spellTags": [
+        "utility"
+      ],
+      "spellTagLabels": [
+        "Специальные и учебные чары"
+      ],
+      "glyph": "book",
+      "magicType": "Магическое явление / техника",
+      "formula": null,
+      "formulaStatus": "Формула не указана / не установлена",
+      "classificationNote": "Назначение — редакционная классификация гримуара; не официальная школьная система."
     },
     {
       "id": "creatures:ashwinder",
@@ -9745,6 +11873,93 @@
       "canon": "Книги",
       "source": "https://www.hp-lexicon.org/thing/phoenix-tears/",
       "details": "Не считать универсальным средством воскрешения или снятия всех проклятий."
+    }
+  ],
+  "spellTaxonomy": [
+    {
+      "id": "counter",
+      "label": "Контрзаклятия",
+      "glyph": "chain"
+    },
+    {
+      "id": "healing",
+      "label": "Лечебная магия",
+      "glyph": "heal"
+    },
+    {
+      "id": "defense",
+      "label": "Защитная магия",
+      "glyph": "shield"
+    },
+    {
+      "id": "attack",
+      "label": "Атакующая магия",
+      "glyph": "wand"
+    },
+    {
+      "id": "restraint",
+      "label": "Сдерживание и обездвиживание",
+      "glyph": "chain"
+    },
+    {
+      "id": "dark",
+      "label": "Тёмная магия и проклятия",
+      "glyph": "moon"
+    },
+    {
+      "id": "unforgivable",
+      "label": "Непростительные проклятия",
+      "glyph": "moon"
+    },
+    {
+      "id": "diagnostic",
+      "label": "Диагностика и обнаружение",
+      "glyph": "eye"
+    },
+    {
+      "id": "mind",
+      "label": "Разум, память и эмоции",
+      "glyph": "eye"
+    },
+    {
+      "id": "household",
+      "label": "Бытовые и ремонтные чары",
+      "glyph": "wand"
+    },
+    {
+      "id": "elements",
+      "label": "Стихийная магия и свет",
+      "glyph": "flame"
+    },
+    {
+      "id": "movement",
+      "label": "Перемещение и левитация",
+      "glyph": "wing"
+    },
+    {
+      "id": "transfiguration",
+      "label": "Трансфигурация и создание",
+      "glyph": "star"
+    },
+    {
+      "id": "stealth",
+      "label": "Сокрытие и охрана",
+      "glyph": "moon"
+    },
+    {
+      "id": "enchant",
+      "label": "Артефакторика и зачарование",
+      "glyph": "gem"
+    },
+    {
+      "id": "jinx",
+      "label": "Сглазы и розыгрыши",
+      "glyph": "wand"
+    },
+    {
+      "id": "utility",
+      "label": "Специальные и учебные чары",
+      "glyph": "book"
     }
   ]
 }
